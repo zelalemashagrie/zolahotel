@@ -1,0 +1,83 @@
+{
+  "home": "Home",
+  "about": "About",
+  "food": "Food",
+  "breakfast": "Breakfast",
+  "lunch": "Lunch",
+  "dinner": "Dinner",
+  "service": "Service",
+  "drinks": "Drinks",
+  "juice": "Juice Drinks",
+  "alcohol": "Alcohol Drinks",
+  "hot": "Hot Drinks",
+  "workers": "Workers",
+  "contact": "Contacts",
+  "pay": "Payments",
+  "hotelName": "ZOLA Hotel",
+  "contactList": "Contact List",
+  "Welcome To Zola Hotel": "Welcome To Zola Hotel",
+  "addItem": "Add Item",
+  "noTitle": "No Title",
+  "noDescription": "No Description",
+  "editItem": "Edit Item",
+  "title": "Title",
+  "description": "Description",
+  "uploadImage": "Upload Image",
+  "cancel": "Cancel",
+  "save": "Save",
+  "update": "Update",
+  "confirmDelete": "Are you sure you want to delete?",
+  "swimming": "Swimming Pool",
+  "hotelOwner": "Hotel Owner",
+  "hall": "Hall",
+  "servicesInfo": {
+    "heading": "Our Services",
+    "intro": "At Zelalem Hotel, we offer a wide range of services to make your stay comfortable and enjoyable. Explore our main services below:",
+    "list": [
+      {
+        "title": "Fine Dining",
+        "description": "Enjoy a wide variety of delicious meals prepared by top chefs."
+      },
+      {
+        "title": "Swimming Pool",
+        "description": "Relax and enjoy our hotel swimming pool for leisure and fitness."
+      },
+      {
+        "title": "Catering Service",
+        "description": "We provide catering for events, parties, and special occasions."
+      },
+      {
+        "title": "Room Service",
+        "description": "Convenient and quick room service for our in-house guests."
+      },
+      {
+        "title": "Event Hosting",
+        "description": "Host meetings, celebrations, or special gatherings in our hotel halls."
+      },
+      {
+        "title": "Transport Service",
+        "description": "Reliable transport services for your convenience."
+      }
+    ]
+  },
+  "addContact": "Add Contact",
+  "editContact": "Edit Contact",
+  "name": "Name",
+  "phone": "Phone",
+  "email": "Email",
+  "address": "Address",
+  "actions": "Actions",
+  "contactUs": "Contact Us",
+  "followUs": "Follow Us",
+  "others": "Others",
+  "privacyPolicy": "Privacy Policy",
+  "copyright": "ZOLA Hotel. All rights reserved.",
+  "aboutTitle": "About Zelalem Hotel",
+  "aboutDescription": "Welcome to Zelalem Hotel, your cozy and friendly destination for delicious food and warm hospitality. We are committed to providing our guests with an unforgettable experience, whether you are visiting for a meal, a special occasion, or a relaxing stay.",
+  "ourMissionTitle": "Our Mission",
+  "ourMissionDescription": "At Zelalem Hotel, our mission is to offer high-quality meals, exceptional service, and a welcoming atmosphere where every guest feels at home.",
+  "ourVisionTitle": "Our Vision",
+  "ourVisionDescription": "We strive to be recognized as one of the top hotels in our city for culinary excellence, outstanding customer service, and a comfortable environment.",
+  "whyChooseUsTitle": "Why Choose Us",
+  "whyChooseUsItems": "- Delicious and diverse menu for all tastes.\n- Friendly and professional staff ready to assist you.\n- Cozy and welcoming atmosphere for families, friends, and solo visitors.\n- Affordable pricing without compromising quality."
+}
