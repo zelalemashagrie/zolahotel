@@ -30,36 +30,8 @@
   "swimming": "Swimming Pool",
   "hotelOwner": "Hotel Owner",
   "hall": "Hall",
-  "servicesInfo": {
-    "heading": "Our Services",
-    "intro": "At Zelalem Hotel, we offer a wide range of services to make your stay comfortable and enjoyable. Explore our main services below:",
-    "list": [
-      {
-        "title": "Fine Dining",
-        "description": "Enjoy a wide variety of delicious meals prepared by top chefs."
-      },
-      {
-        "title": "Swimming Pool",
-        "description": "Relax and enjoy our hotel swimming pool for leisure and fitness."
-      },
-      {
-        "title": "Catering Service",
-        "description": "We provide catering for events, parties, and special occasions."
-      },
-      {
-        "title": "Room Service",
-        "description": "Convenient and quick room service for our in-house guests."
-      },
-      {
-        "title": "Event Hosting",
-        "description": "Host meetings, celebrations, or special gatherings in our hotel halls."
-      },
-      {
-        "title": "Transport Service",
-        "description": "Reliable transport services for your convenience."
-      }
-    ]
-  },
+  
+  
   "addContact": "Add Contact",
   "editContact": "Edit Contact",
   "name": "Name",
